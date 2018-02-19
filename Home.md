@@ -1,1 +1,0 @@
-Welcome to the rkmh wiki! We're going to have stuff here soon. For now, check the README and contact me via GitHub if you need help.
